@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard · Meridian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="dash-topbar">
+    <p class="wordmark">Meridian</p>
+    <button class="btn-ghost" id="logoutBtn">Sign out</button>
+  </div>
+
+  <main class="dash-main">
+    <h1>Welcome, <span id="userName">…</span></h1>
+    <p class="dash-email" id="userEmail"></p>
+
+    <div class="session-card">
+      <div class="session-card-header">Session</div>
+      <div class="session-row">
+        <span class="session-label">Token</span>
+        <span class="session-value mono" id="tokenSnippet">—</span>
+      </div>
+      <div class="session-row">
+        <span class="session-label">Session issued</span>
+        <span class="session-value" id="issuedAt">—</span>
+      </div>
+      <div class="session-row">
+        <span class="session-label">Member since</span>
+        <span class="session-value" id="memberSince">—</span>
+      </div>
+      <div class="session-row">
+        <span class="session-label">Status</span>
+        <span class="session-value"><span class="status-dot"></span>Active</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

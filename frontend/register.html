@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Create account · Meridian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-card">
+      <p class="wordmark">Meridian</p>
+      <div class="meridian-line" id="meridianLine"></div>
+
+      <h1>Create your account</h1>
+      <p class="auth-subtitle">Takes about a minute. No credit card, no confirmation email.</p>
+
+      <div class="error-box" id="errorBox" role="alert" hidden></div>
+
+      <form id="registerForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Cooper" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="At least 6 characters" autocomplete="new-password" minlength="6" required />
+        </div>
+        <div class="field">
+          <label for="confirmPassword">Confirm password</label>
+          <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password" autocomplete="new-password" minlength="6" required />
+        </div>
+        <button type="submit" class="btn-primary" id="submitBtn">Create account</button>
+      </form>
+
+      <p class="auth-footer">Already have an account? <a href="index.html">Sign in</a></p>
+    </div>
+  </main>
+  <script src="js/register.js"></script>
+</body>
+</html>
